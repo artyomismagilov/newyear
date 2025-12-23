@@ -89,15 +89,24 @@ body {
         height: 566px;
     }
 
+    .paper {
+        padding: 12% 7% 7% 7%;
+    }
+
     .letter__header {
         font-size: 1.25rem;
     }
     
-    .letter__text {
+    .letter__text__element {
         font-size: 1rem;
     }
     
     .letter__sign {
         font-size: 1rem;
+    }
+
+    #garland {
+        min-width: 160% !important;
+        max-height: 75vh;
     }
 }
