@@ -1,0 +1,37 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --red: #c1272d;
+    --green: #006837;
+    --redb: #7b191d;
+    --greenb:rgb(2, 60, 33);
+}
+
+#garland {
+    width: 100%;
+    position: absolute;
+    top: -120px;
+    left: 50%;
+    transform: translate(-50%, 0);
+}
+
+header {
+    height: 100px;
+    background-color: var(--redb);
+    
+}
+
+.main {
+    height: 300rem;
+    background-color: var(--greenb);
+    box-shadow: -2px 2px 62px 7px rgba(0, 0, 0, 0.72) inset;
+}
+
+footer {
+    height: 100px;
+    background-color: var(--redb);
+}
