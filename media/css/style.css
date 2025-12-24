@@ -83,6 +83,36 @@ body {
     height: 100vh;
 }
 
+.axe {
+    position: absolute;
+    max-width: 10vw;
+}
+
+.first {
+    top: 0;
+    left: -20%;
+}
+
+.second {
+    top: 20%;
+    right: -20%;
+}
+
+.third {
+    top: 40%;
+    left: -20%;
+}
+
+.fourth {
+    top: 60%;
+    right: -20%;
+}
+
+.fifth {
+    top: 80%;
+    left: -20%;
+}
+
 @media (max-width: 436px) {
     .paper {
         width: 395px;
